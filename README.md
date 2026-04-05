@@ -1,20 +1,24 @@
-<<<<<<< HEAD
-# qaser_al_hadaya
+# 🛍 Qaser Al Hadaya - Flutter E-Commerce App
 
-A new Flutter project.
+A professional mobile e-commerce application built using Flutter.
 
-## Getting Started
+## 🚀 Features
+- Product listing
+- Product details
+- Add to cart
+- State management using Bloc
+- Local storage using Hive
 
-This project is a starting point for a Flutter application.
+## 🛠 Tech Stack
+- Flutter
+- Dart
+- Flutter Bloc
+- Dio (API)
+- Hive (Local Storage)
 
-A few resources to get you started if this is your first Flutter project:
+## 📸 Screenshots
+(Add screenshots here)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# flutter-gift-shop-app
->>>>>>> 5c78c087a1c8d6db5c77facde138b01e2d0a1754
+## 📦 Installation
+flutter pub get
+flutter run
